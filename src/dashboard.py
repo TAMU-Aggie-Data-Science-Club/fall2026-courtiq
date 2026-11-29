@@ -129,6 +129,18 @@ DARK_STYLE = """
     background:#1b2731 !important; color:#ece6da !important;}
 [role="option"], [role="option"] * {color:#ece6da !important;}
 [role="option"]:hover, [role="option"][aria-selected="true"] {background:#2a3b47 !important;}
+[data-testid="stMainMenuPopover"] li {background:transparent !important; color:#ece6da !important;}
+[data-testid="stMainMenuPopover"] [role="option"]:hover {background:#2a3b47 !important;}
+[data-testid="stMainMenuPopover"] [data-testid="stMainMenuDivider"] {border-color:#34444f !important; background:#34444f !important;}
+[role="dialog"] {background:#1b2731 !important; color:#ece6da !important; color-scheme:dark;}
+[role="dialog"] :is(h1,h2,h3,h4,h5,h6,p,label,span,div) {color:#ece6da;}
+[role="dialog"] :is(small,[data-testid="stCaptionContainer"]) {color:#b9c2c8 !important;}
+[role="dialog"] [data-baseweb="select"] > div {background:#22313c !important; border-color:#3a4a56 !important;}
+[role="dialog"] :is(button[kind="secondary"],[data-testid="stBaseButton-secondary"]) {
+    background:#22313c !important; color:#ece6da !important; border-color:#3a4a56 !important;}
+[role="dialog"] button[aria-label="Close"] svg {fill:#ece6da; color:#ece6da;}
+[role="dialog"] [data-baseweb="select"] svg {fill:#ece6da; color:#ece6da;}
+[role="dialog"] input[type="checkbox"]:not(:checked) {border-color:#8e9aa3 !important;}
 [data-baseweb="calendar"][role="application"] {
     color-scheme:dark;background:#1b2731 !important;color:#ece6da !important;}
 [data-baseweb="popover"]:has([data-baseweb="calendar"]) {
