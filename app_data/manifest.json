@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-25T08:32:17.990487+00:00",
+  "built_at": "2026-12-01T21:26:09.629942+00:00",
   "start_season": 2015,
   "source_urls": [
     "https://www.kaggle.com/datasets/eoinamoore/historical-nba-data-and-player-box-scores",
@@ -17,19 +17,34 @@
   "advanced_metrics": "TS/eFG reconstructed from totals. USG/AST%/ORTG/DRTG/NRTG/PIE season values unavailable: no authoritative aggregation supplied.",
   "sources": [
     {
+      "file": "LeagueSchedule24_25.csv",
+      "bytes": 147173,
+      "sha256": "a9064ca1fb41912c9517080268f5820ae52797f45de005bf1dc3fa9f0121e448"
+    },
+    {
+      "file": "LeagueSchedule25_26.csv",
+      "bytes": 190434,
+      "sha256": "fb3b4151da8c6fc6161bd868f657867b124a61a149d2876d2a65f95ed099ebbb"
+    },
+    {
+      "file": "LeagueSchedule26_27.csv",
+      "bytes": 174103,
+      "sha256": "1a4cbd3797795620d15f8b225ea2ac9707598ca26cdad395cab3111fbc8b4e64"
+    },
+    {
       "file": "Players.csv",
       "bytes": 534548,
       "sha256": "e7d530faa10368a0c8fad6ab111a86f0adc6bfdecbda27945f802afe11bf3858"
     },
     {
       "file": "PlayerStatistics.csv",
-      "bytes": 391864933,
-      "sha256": "caed618a93b25fc31e1626d4d99a8efaecf2f41f2395d1be48f2e1baef8286d0"
+      "bytes": 392092042,
+      "sha256": "5e3b76fb85000d16ee41f46bdc0585c880680ed85931956c47b9d0769d61872b"
     },
     {
       "file": "PlayerStatisticsExtended.csv",
-      "bytes": 457463737,
-      "sha256": "2d83f36978341cce3c92bd1f513b5654ce5da3646e51948a23d50b73fb98018c"
+      "bytes": 457904589,
+      "sha256": "22a0734bfe74d6832c80a5028e5dc3e295032f28f9ac69a0daed5ce8c43ca802"
     },
     {
       "file": "TeamHistories.csv",
@@ -38,13 +53,13 @@
     },
     {
       "file": "TeamStatistics.csv",
-      "bytes": 36187980,
-      "sha256": "9917a995c02102693eec4b46c307d23806c7500378c8a05b5fff23842a5e8893"
+      "bytes": 36208448,
+      "sha256": "290447700e6337f5641384e2654b97bfa63f33b6878d0311654f55b6f72e81c7"
     },
     {
       "file": "TeamStatisticsExtended.csv",
-      "bytes": 38507990,
-      "sha256": "9d0a230302a0119a3e0a78989fa14354b94de790ce1f7d902287dc34ddd3a556"
+      "bytes": 38546208,
+      "sha256": "e5e76f50b99b8f86f9fc188c8ba4064fcff70c4d38fb265f5fde1d6e4b93f8d8"
     },
     {
       "file": "nba_2008-2026.csv",
@@ -64,12 +79,12 @@
     "2023-24": 1230,
     "2024-25": 1224,
     "2025-26": 1230,
-    "2026-27": 258
+    "2026-27": 296
   },
   "tables": {
     "games": {
-      "rows": 13461,
-      "app_rows": 3942,
+      "rows": 13499,
+      "app_rows": 3980,
       "columns": {
         "game_id": "int64",
         "date": "datetime64[ns]",
@@ -85,11 +100,11 @@
         "total": "int64",
         "overtime": "float64"
       },
-      "app_bytes": 52336
+      "app_bytes": 52843
     },
     "team_games": {
-      "rows": 26922,
-      "app_rows": 7884,
+      "rows": 26998,
+      "app_rows": 7960,
       "columns": {
         "game_id": "int64",
         "team_id": "int64",
@@ -169,11 +184,11 @@
         "pre_tov_pct_20": "float64",
         "pre_tov_pct_season": "float64"
       },
-      "app_bytes": 3042920
+      "app_bytes": 3071591
     },
     "player_games": {
-      "rows": 284758,
-      "app_rows": 84599,
+      "rows": 285566,
+      "app_rows": 85407,
       "columns": {
         "game_id": "int64",
         "player_id": "int64",
@@ -224,11 +239,11 @@
         "rest": "float64",
         "back_to_back": "bool"
       },
-      "app_bytes": 7302994
+      "app_bytes": 7377378
     },
     "player_season": {
-      "rows": 13714,
-      "app_rows": 13714,
+      "rows": 13721,
+      "app_rows": 13721,
       "columns": {
         "player_id": "int64",
         "team_id": "int64",
@@ -291,11 +306,11 @@
         "experience": "float64",
         "is_top50": "bool"
       },
-      "app_bytes": 2541147
+      "app_bytes": 2545708
     },
     "on_off": {
-      "rows": 7277,
-      "app_rows": 7277,
+      "rows": 7281,
+      "app_rows": 7281,
       "columns": {
         "player_id": "int64",
         "team_id": "int64",
@@ -321,7 +336,7 @@
         "without_netrtg": "float64",
         "reliability": "object"
       },
-      "app_bytes": 528275
+      "app_bytes": 528822
     },
     "top50_players": {
       "rows": 50,
@@ -399,11 +414,11 @@
         "teamAbbrev": "object",
         "team_code": "object"
       },
-      "app_bytes": 672
+      "app_bytes": 676
     },
     "player_vs_team": {
-      "rows": 137476,
-      "app_rows": 137476,
+      "rows": 138051,
+      "app_rows": 138051,
       "columns": {
         "player_id": "int64",
         "opponent_id": "int64",
@@ -413,11 +428,11 @@
         "rebounds_pg": "float64",
         "assists_pg": "float64"
       },
-      "app_bytes": 932824
+      "app_bytes": 936295
     },
     "odds_history": {
-      "rows": 13461,
-      "app_rows": 3942,
+      "rows": 13499,
+      "app_rows": 3980,
       "columns": {
         "game_id": "int64",
         "date": "datetime64[ns]",
@@ -443,9 +458,9 @@
         "went_over": "float64",
         "line_timing": "object"
       },
-      "app_bytes": 71032
+      "app_bytes": 71579
     }
   },
   "pipeline_sha256": "84b0a927448f758b0ff0b547fc8f9cba9ee1b9bee84d88d00e3c94e51f97713d",
-  "version": "b92ab9c449c4"
+  "version": "ba25d626f057"
 }
